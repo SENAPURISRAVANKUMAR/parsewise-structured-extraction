@@ -1,0 +1,4 @@
+Product sync — April 18, 2025
+
+Attendees: Maya Chen, Jordan Lee
+We agreed to move the dashboard review to May 2, 2025. Jordan will share the updated prototype by April 25. The team flagged that the current import flow needs clearer error messages.
